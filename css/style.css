@@ -1,0 +1,167 @@
+/* ألوان مميزة للموقع */
+body {
+	background-color: #f8f5f2;
+}
+.bg-brown {
+	background-color: #795548 !important;
+	color: #fff !important;
+}
+.bg-light-brown {
+	background-color: #d7ccc8 !important;
+}
+.card {
+	border: none;
+	box-shadow: 0 2px 12px rgba(121,85,72,0.08);
+	border-radius: 16px;
+}
+.card-title {
+	color: #795548;
+}
+.list-group-item {
+	background: #f3e9e1;
+	border: none;
+}
+.navbar, .footer {
+	background-color: #795548 !important;
+}
+.btn-primary {
+	background-color: #795548;
+	border-color: #795548;
+}
+.btn-primary:hover {
+	background-color: #5d4037;
+	border-color: #5d4037;
+}
+.btn-outline-primary {
+	color: #795548;
+	border-color: #795548;
+}
+.btn-outline-primary:hover {
+	background-color: #795548;
+	color: #fff;
+}
+/* لون مخصص للعناوين الجانبية */
+.text-brown {
+	color: #795548 !important;
+}
+/* style.css - Coffee Site */
+body {
+	font-family: 'Cairo', Arial, sans-serif;
+	background-color: #f8f9fa;
+	direction: rtl;
+}
+header, footer {
+	font-family: inherit;
+}
+h1, h2, h3, h4, h5 {
+	font-weight: bold;
+}
+section {
+	margin-bottom: 2rem;
+}
+/* Flexbox example for about page */
+.flex-container {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem;
+	justify-content: center;
+}
+.flex-item {
+	background: #fff3cd;
+	padding: 1rem;
+	border-radius: 8px;
+	min-width: 200px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+/* Responsive design */
+@media (max-width: 768px) {
+	.flex-container {
+		flex-direction: column;
+		align-items: stretch;
+	}
+	.row {
+		flex-direction: column;
+	}
+}
+/* Aside style */
+aside {
+	border-right: 4px solid #795548;
+	background: #f3e9e1;
+	padding: 1rem;
+	margin-bottom: 1rem;
+	border-radius: 8px;
+}
+/* Table style */
+table {
+	background: #fff;
+}
+th {
+	background: #795548;
+	color: #fff;
+}
+/* List style */
+ul {
+	list-style: square inside;
+}
+/* Modal custom style */
+.modal-content {
+	border-radius: 12px;
+}
+/* Toast custom style */
+.toast {
+	font-size: 1rem;
+}
+/* Navbar custom */
+.navbar-brand {
+	font-size: 1.5rem;
+	font-weight: bold;
+}
+.nav-link {
+	font-size: 1.1rem;
+}
+/* Slider placeholder */
+#slider {
+	min-height: 200px;
+	background: #e0c9a6;
+	border-radius: 12px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #795548;
+	font-size: 2rem;
+}
+/* Gallery unified image style */
+.gallery-img-box {
+	width: 100%;
+	aspect-ratio: 1/1;
+	background: #fff;
+	border-radius: 16px;
+	box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+	margin-bottom: 0.5rem;
+}
+.gallery-img {
+	width: 90%;
+	height: 90%;
+	object-fit: cover;
+	border-radius: 12px;
+	border: 2px solid #795548;
+	box-shadow: 0 1px 6px rgba(121,85,72,0.15);
+	transition: transform 0.2s;
+}
+.gallery-img:hover {
+	transform: scale(1.05);
+}
+/* تعريفات القهوة داخل aside */
+.coffee-definition {
+	background: #ffe0b2;
+	color: #4e342e;
+	padding: 4px 10px;
+	border-radius: 8px;
+	font-weight: 500;
+	margin-left: 6px;
+	display: inline-block;
+}

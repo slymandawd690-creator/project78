@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>القهوة - الصفحة الرئيسية</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        body { background: #f6f3ee; }
+        .section-bg { background: #fff; border-radius: 18px; box-shadow: 0 2px 16px rgba(121,85,72,0.07); padding: 2rem 1rem; margin-bottom: 2rem; }
+        .card-img-top { height: 180px; object-fit: cover; border-radius: 12px 12px 0 0; }
+        .card { border: none; border-radius: 16px; }
+        .card-title { font-size: 1.2rem; color: #795548; }
+        .display-5 { color: #6d4c41; }
+        aside { background: #f3e9e1; border-right: 4px solid #795548; }
+        hr { border-top: 2px solid #e0c9a6; }
+        .list-group-item { background: transparent; border: none; font-size: 1.05rem; }
+        .btn-outline-primary { border-radius: 8px; }
+        .fa-mug-hot, .fa-coffee, .fa-history, .fa-heartbeat, .fa-images, .fa-star { margin-left: 8px; }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">موقع القهوة</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">عن القهوة</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">تواصل معنا</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#" id="openRegister">تسجيل حساب</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#" id="openLogin">تسجيل الدخول</a></li>
+                             <li class="nav-item"><a class="nav-link" href="gallery.html">معرض الصور والفيديو</a></li>
+                    </ul>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <section class="container mt-5">
+        <div class="section-bg mb-5">
+            <div class="row mb-4">
+                <div class="col-lg-8 mx-auto text-center">
+                        <h1 class="display-5 fw-bold mb-3"><i class="fas fa-mug-hot text-warning"></i> مرحباً بك في عالم القهوة</h1>
+                        <p class="lead">اكتشف أسرار القهوة، أنواعها، وفوائدها الصحية. استمتع بتجربة فريدة لعشاق القهوة!</p>
+                    </div>
+                </div>
+                <div class="row mb-4 justify-content-center">
+                <div class="col-lg-9 mx-auto">
+                    <div class="wowslider-box p-4 bg-light rounded shadow-lg text-center position-relative" style="overflow:hidden;">
+                        <button id="wowslider-prev" class="btn btn-dark position-absolute top-50 start-0 translate-middle-y" style="z-index:2; width:48px; height:48px; border-radius:50%;"><i class="fas fa-chevron-right"></i></button>
+                        <img id="wowslider-img" src="../images/OIP (14.webp" alt="سلايدر القهوة" style="width:100%;max-width:700px;height:400px;object-fit:cover;border-radius:18px;box-shadow:0 4px 24px #79554833;transition:box-shadow 0.3s;">
+                        <button id="wowslider-next" class="btn btn-dark position-absolute top-50 end-0 translate-middle-y" style="z-index:2; width:48px; height:48px; border-radius:50%;"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-bg mb-5">
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card h-100 shadow-sm text-center">
+                        <img src="../images/offee15.jpg" class="card-img-top" alt="قهوة عربية">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-coffee text-brown"></i> القهوة العربية</h5>
+                            <p class="card-text">نكهة أصيلة وتقاليد عريقة في التحضير.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card h-100 shadow-sm text-center">
+                        <img src="../images/coffee16.jpg" class="card-img-top" alt="كابتشينو">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-coffee text-brown"></i> كابتشينو</h5>
+                            <p class="card-text">مزيج رائع من الحليب والقهوة برغوة غنية.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card h-100 shadow-sm text-center">
+                        <img src="../images/coffee12.jpg" class="card-img-top" alt="إسبريسو">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-coffee text-brown"></i> إسبريسو</h5>
+                            <p class="card-text">قهوة مركزة لعشاق النكهة القوية.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card h-100 shadow-sm text-center">
+                        <img src="../images/coffee13.jpg" class="card-img-top" alt="لاتيه">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-coffee text-brown"></i> لاتيه</h5>
+                            <p class="card-text">قهوة بالحليب بطعم ناعم ومميز.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-bg mb-5">
+            <div class="row">
+                <div class="col-md-6">
+                    <aside class="p-3 rounded shadow-sm">
+                        <h4 class="mb-3"><i class="fas fa-history text-secondary"></i> تاريخ القهوة</h4>
+                        <p>القهوة اكتشفت أولاً في اليمن، ثم انتشرت حول العالم لتصبح المشروب الأكثر شعبية.</p>
+                    </aside>
+                </div>
+                <div class="col-md-6">
+                    <h4 class="mb-3"><i class="fas fa-heartbeat text-danger"></i> فوائد القهوة</h4>
+                    <table class="table table-bordered">
+                        <thead><tr><th>الفائدة</th><th>التوضيح</th></tr></thead>
+                        <tbody>
+                            <tr><td>زيادة النشاط</td><td>تحتوي على الكافيين الذي ينشط الجسم</td></tr>
+                            <tr><td>تحسين المزاج</td><td>تساعد على تحسين الحالة النفسية</td></tr>
+                            <tr><td>غنية بمضادات الأكسدة</td><td>تحمي الجسم من الأمراض</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div class="section-bg mb-5">
+            <div class="row">
+                <div class="col-md-7">
+                    <h4 class="mb-3"><i class="fas fa-images text-info"></i> معرض الصور والفيديو</h4>
+                    <div class="d-flex gap-2 mb-2">
+                        <img src="../images/coffee1.jpg" alt="قهوة" style="width:70px;height:70px;border-radius:8px;object-fit:cover;">
+                        <img src="../images/coffee2.jpg" alt="قهوة" style="width:70px;height:70px;border-radius:8px;object-fit:cover;">
+                        <img src="../images/OIP.webp" alt="قهوة" style="width:70px;height:70px;border-radius:8px;object-fit:cover;">
+                    </div>
+                    <a href="gallery.html" class="btn btn-outline-primary"> مشاهدة المزيد</a>
+                </div>
+                <div class="col-md-5">
+                    <h4 class="mb-3"><i class="fas fa-star text-warning"></i> مميزات موقعنا</h4>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">تصميم متجاوب وحديث</li>
+                        <li class="list-group-item">تسجيل دخول وتسجيل حساب بسهولة</li>
+                        <li class="list-group-item">معرض صور وفيديو احترافي</li>
+                        <li class="list-group-item">معلومات مفيدة عن القهوة</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        <div>جميع الحقوق محفوظة &copy; 2025 | موقع القهوة</div>
+    </footer>
+            <!-- Modal تسجيل حساب -->
+            <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="registerModalLabel">تسجيل حساب جديد</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <form id="registerForm">
+                            <div class="modal-body">
+                                <div class="mb-3">
+                                    <label for="regName" class="form-label">الاسم</label>
+                                    <input type="text" class="form-control" id="regName" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="regEmail" class="form-label">البريد الإلكتروني</label>
+                                    <input type="email" class="form-control" id="regEmail" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="regPass" class="form-label">كلمة المرور</label>
+                                    <input type="password" class="form-control" id="regPass" required>
+                                </div>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="submit" class="btn btn-primary">تسجيل</button>
+                            </div>
+                 </form>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="loginModalLabel">تسجيل الدخول</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <form id="loginForm">
+                            <div class="modal-body">
+                                <div class="mb-3">
+                                    <label for="loginEmail" class="form-label">البريد الإلكتروني</label>
+                                    <input type="email" class="form-control" id="loginEmail" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="loginPass" class="form-label">كلمة المرور</label>
+                                    <input type="password" class="form-control" id="loginPass" required>
+                                </div>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="submit" class="btn btn-success">دخول</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+          
+            <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 9999">
+                <div id="mainToast" class="toast align-items-center text-bg-primary border-0" role="alert" aria-live="assertive" aria-atomic="true">
+                    <div class="d-flex">
+                        <div class="toast-body" id="toastMsg">
+                            
+                        </div>
+                        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+                    </div>
+                </div>font
+            </div>
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/wowslider.js"></script>
+</body>
+</html>
